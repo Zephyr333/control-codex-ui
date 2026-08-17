@@ -1,0 +1,5 @@
+outputs/
+work/
+node_modules/
+*.log
+
