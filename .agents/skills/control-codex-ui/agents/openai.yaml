@@ -1,0 +1,4 @@
+interface:
+  display_name: "Control Codex UI"
+  short_description: "Inspect, control, and capture Codex UI on Windows"
+  default_prompt: "Use $control-codex-ui to inspect and capture the current Codex window on Windows."
